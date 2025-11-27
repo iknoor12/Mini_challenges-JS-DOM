@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Square of number</title>
+</head>
+<body>
+    <input type="number" placeholder="Enter a positive number..">
+    <button class="btn">Square</button>
+    <div>SQUARE : </div>
+</body>
+<script>
+
+  let content = document.querySelector("input");
+  let btn = document.querySelector(".btn");
+  let ans = document.querySelector("div");
+
+  function squareNum(){
+    let number = Number(content.value);
+    if(number > 0){
+      let answer = number ** 2;
+      // console.log(answer);
+      ans.textContent = "SQUARE : "+ answer;
+    } else {
+      // console.log("Enter a valid number!");
+      ans.textContent = "SQUARE : Enter a valid number!";
+    }
+  }
+
+  btn.addEventListener("click" ,squareNum);
+
+
+  btn.style.padding = "7px";
+  content.style.padding = "7px";
+  ans.style.border = "1px solid black";
+  ans.style.width = "15rem";
+  ans.style.height = "5rem";
+  ans.style.marginTop = "2rem";
+  ans.style.paddingTop = "1rem";
+  ans.style.paddingLeft = "1rem";
+
+</script>
+</html>

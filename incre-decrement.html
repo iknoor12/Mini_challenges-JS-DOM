@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Increment-Decrement</title>
+</head>
+<body>
+    <input type="number" placeholder="Enter a number">
+    <button class="btn1">Increment</button>
+    <button class="btn2">Decrement</button>
+</body>
+<script>
+    let input = document.querySelector("input");
+    let btn1 = document.querySelector(".btn1");
+    let btn2 = document.querySelector(".btn2");
+        
+    function Increment(){
+        let number = Number(input.value);
+        for(let i=0; i<1; i++){   //loop should run one time bcz i don't want answer come multiple time.
+            number += 1;
+        }
+        input.value = number;   // updating input value.
+    }
+    
+    function Decrement(){
+        let number = Number(input.value);
+        for(let i=0; i<1; i++){   //loop should run one time bcz i don't want answer come multiple time.
+            number -= 1;
+        }
+        input.value = number;   // updating input value.
+    }
+
+    btn1.addEventListener("click", Increment);
+    btn2.addEventListener("click", Decrement);
+
+</script>
+</html>

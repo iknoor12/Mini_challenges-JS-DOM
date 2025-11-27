@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toggle Effect</title>
+</head>
+<body>
+    <select class="dropdown">
+        <option value="light">Light Mode</option>
+        <option value="dark">Dark Mode</option>
+    </select>
+    <p>Hey! This is IKNOOR.</p>
+</body>
+<script>
+
+    let body = document.querySelector("body");
+    let mode = document.querySelector(".dropdown");
+
+    function toggle(){
+        let currMode = mode.value;
+        if(currMode === "dark"){
+            body.style.backgroundColor = "black";
+            body.style.color= "white";
+        } else{
+            body.style.backgroundColor = "white";
+            body.style.color = "black";
+        }
+    }
+
+    mode.addEventListener("click", toggle);
+    
+
+</script>
+</html>
